@@ -1,0 +1,1 @@
+[Full Java code defining the `Account` entity.]

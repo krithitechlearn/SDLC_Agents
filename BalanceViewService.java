@@ -1,0 +1,1 @@
+[Full Java code implementing balance retrieval logic.]
